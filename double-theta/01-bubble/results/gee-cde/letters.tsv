@@ -1,0 +1,9 @@
+letterPaper	pulled	dlog_dw	dlog_dE1	dlog_dE2
+K	Sqrt[w]	1/(2*w)	0	0
+k1	-E1	0	E1^(-1)	0
+k2	-E2	0	0	E2^(-1)
+K - k1	E1 + Sqrt[w]	(2*E1*Sqrt[w] + 2*w)^(-1)	(E1 + Sqrt[w])^(-1)	0
+K + k1	-E1 + Sqrt[w]	(-2*E1*Sqrt[w] + 2*w)^(-1)	(E1 - Sqrt[w])^(-1)	0
+K - k2	E2 + Sqrt[w]	(2*E2*Sqrt[w] + 2*w)^(-1)	0	(E2 + Sqrt[w])^(-1)
+K + k2	-E2 + Sqrt[w]	(-2*E2*Sqrt[w] + 2*w)^(-1)	0	(E2 - Sqrt[w])^(-1)
+k1 + k2	-E1 - E2	0	(E1 + E2)^(-1)	(E1 + E2)^(-1)

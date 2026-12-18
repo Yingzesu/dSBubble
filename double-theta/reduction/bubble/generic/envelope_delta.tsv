@@ -1,0 +1,15 @@
+key	value	evidence
+epoch	2026-10-31 新纪元（dSIBP 026 于 2026-10-30 14:05 改动后重导；target 前置族序）	templateCount 19（旧 28）；ordering=targetFirst
+targetBox_a	[0,5]	T(Ex=3)：a_i≥0、b_j≥0、Σa＋Σb ≤ max(N_t,N_k)＋3＝5
+targetBox_b	[0,5]	同上；盒内 target 308 个
+M_full_a	[-1,6]	最小完成包络（gens2：4674 积分／5249 方程，308 target＝24＋284＋0＋0，全系统留剩 954）
+M_full_b	[-2,7]	同上；J 键集与 flat 编号同基准 gent0 逐项一致
+Delta_a_plus	1	M_amax−A_amax＝6−5；墙：aMax 6→5（gens5）→ 28 主积分，新增 J[{0,5},{{0,0,0},{0,0,0}},{}]、J[{0,5},{{0,1,0},{0,0,0}},{}]、J[{5,0},{{0,0,0},{0,0,0}},{}]、J[{5,0},{{0,1,0},{0,0,0}},{}]
+Delta_a_minus	1	A_amin−M_amin＝0−(−1)；墙：aMin −1→0（gens1）→ 26 主积分，新增 J[{1,0},{{0,0,0},{1,0,0}},{}]、J[{3,0},{{0,0,0},{0,0,0}},{}]
+Delta_b_plus	2	M_bmax−A_bmax＝7−5；墙：bMax 7→6（gens4）→ 27 主积分，新增 J[{0,0},{{0,1,0},{5,0,0}},{}]、J[{0},{{0},{5}},{}]、J[{1,0},{{0,0,0},{1,0,0}},{}]
+Delta_b_minus	2	A_bmin−M_bmin＝0−(−2)；墙：bMin −2→−1（gens3）→ 54 主积分（关系大面积缺失，30 个盒内新增）
+usage	DE/dlog target 盒外扩 Δ=(1,1,2,2)	a⁺ 扩 1、a⁻ 扩 1、b⁺ 扩 2、b⁻ 扩 2；旧纪元值 (2,1,2,2) 作废（aMax 7→6 收窄一格）
+plusStability	M_full⊕1＝a[-2,8]×b[-3,8] PASS	genx1：7551 积分／9204 方程，24 主积分 J 键与 flat 编号全同、盒外列 0
+cutStability	SeedEnvelopeCut {10,4,10,4} PASS	gent1（基准包络，9040/13313）与 gens2c（M_full，8347/12537）均 24 主积分、J 键与 flat 编号全同 → 非截断伪影
+masters	24（target 前置族序下盒内表观主积分）	masters_t3.tsv；盒外列 0、证零 0、闭包破坏 0
+ordering	targetFirst	define-family T（9 指标）先于 B（3 指标）；T 内按指标和升序＝Σa＋Σb＋Σθ＋sector

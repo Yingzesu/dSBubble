@@ -1,0 +1,6 @@
+letterDiag	pulledDiag	dlog_dw	dlog_dP0
+Sqrt[w]	Sqrt[w]	1/(2*w)	0
+P0	P0	0	P0^(-1)
+Sqrt[w] - P0	-P0 + Sqrt[w]	1/(2*(-P0 + Sqrt[w])*Sqrt[w])	-(-P0 + Sqrt[w])^(-1)
+Sqrt[w] + P0	P0 + Sqrt[w]	1/(2*(P0 + Sqrt[w])*Sqrt[w])	(P0 + Sqrt[w])^(-1)
+2 P0	2*P0	0	P0^(-1)

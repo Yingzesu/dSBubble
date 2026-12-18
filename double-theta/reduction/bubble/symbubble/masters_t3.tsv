@@ -1,0 +1,15 @@
+jkey	flat	bname	sector	parity	sumpow	inT3box	stability
+J[{0, 0}, {{0, 0, 0}, {0, 0, 0}}, {}]	2	B[2,1,1]	top	EE	0	in	in-box/stable（Ex=3..7 全档、包络双向外扩全存活）
+J[{0, 1}, {{0, 0, 0}, {0, 0, 0}}, {}]	4	B[4,1,1]	top	EE	1	in	in-box/stable（同上）
+J[{0, 0}, {{0, 0, 0}, {1, 0, 0}}, {}]	8	B[8,1,1]	top	EO	1	in	in-box/stable（同上）
+J[{0}, {{1}, {1}}, {}]	21	B[21,1,1]	subsector	EE	2	in	in-box/stable（同上；026 已按镜像轨道合并接触扇区，两 pack 各 1 槽）
+J[{0, 0}, {{0, 0, 0}, {2, 0, 0}}, {}]	23	B[23,1,1]	top	EE	2	in	in-box/stable（同上）
+J[{0, 0}, {{2, 0, 0}, {0, 0, 0}}, {}]	25	B[25,1,1]	top	EE	2	in	in-box/stable（同上）
+J[{0}, {{1}, {2}}, {}]	49	B[49,1,1]	subsector	EO	3	in	in-box/stable（同上）
+J[{0}, {{2}, {1}}, {}]	50	B[50,1,1]	subsector	OE	3	in	in-box/stable（同上）
+J[{0, 0}, {{0, 0, 0}, {3, 0, 0}}, {}]	52	B[52,1,1]	top	EO	3	in	in-box/stable（同上）
+J[{0, 0}, {{3, 0, 0}, {0, 0, 0}}, {}]	55	B[55,1,1]	top	OE	3	in	in-box/stable（同上）
+J[{0}, {{2}, {2}}, {}]	98	B[98,1,1]	subsector	OO	4	in	in-box/stable（同上）
+J[{0, 0}, {{2, 0, 0}, {2, 0, 0}}, {}]	103	B[4,2,1]	top	EE	4	in	in-box/stable（同上）
+J[{0, 0}, {{0, 0, 0}, {5, 0, 0}}, {}]	177	B[78,2,1]	top	EO	5	in	in-box/stable（Ex=3..7 全存活；EO 奇阶梯 b=1→3→5 在 5 饱和）
+J[{0, 0}, {{5, 0, 0}, {0, 0, 0}}, {}]	182	B[83,2,1]	top	OE	5	in	in-box/stable（Ex=3..7 全存活；OE 奇阶梯 b=1→3→5 在 5 饱和）

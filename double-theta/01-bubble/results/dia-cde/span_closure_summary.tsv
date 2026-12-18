@@ -1,0 +1,4 @@
+point	rankFhat	extrasInFhatSpan	outsideDirs	deClosure(m10Rows)
+note	f1..3=e1..3 canary OK at both points; m1..m9 rows IN span; m10 rows leak purely into e_12 (id695) at both points
+pt1	10 / 10 (in 12-dim master space)	11:IN,12:OUT	[6, 10, 12]	dimS0=16(col1112rank=2) ss11:OPEN(rank 11) E1:OPEN(rank 11) E2:OPEN(rank 11)
+pt2	10 / 10 (in 12-dim master space)	11:IN,12:OUT	[6, 10, 12]	dimS0=16(col1112rank=2) ss11:OPEN(rank 11) E1:OPEN(rank 11) E2:OPEN(rank 11)

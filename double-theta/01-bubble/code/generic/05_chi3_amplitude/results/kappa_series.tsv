@@ -1,0 +1,11 @@
+A	name	pole_k	kappa_m2	kappa_m1
+1	kappa1	2	2	-2*I*pi*delta - 4*log(2)
+2	kappa2	2	2	-2*I*pi*delta - 4*log(2)
+3	kappa3	0	0	0
+4	kappa4	2	-2	2*I*pi*delta + 4*log(2)
+5	kappa5	2	delta**2/(delta**2 + 3*delta + 2)	-I*pi*delta**3/(delta**2 + 3*delta + 2)
+6	kappa6	2	4/(delta + 2)	-4*I*pi*delta/(delta + 2)
+7	kappa7	0	0	0
+8	kappa8	0	0	0
+9	kappa9	2	2	-2*I*pi*delta - 4*log(2)
+10	kappa10	0	0	0

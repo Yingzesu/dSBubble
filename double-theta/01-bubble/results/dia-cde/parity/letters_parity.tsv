@@ -1,0 +1,6 @@
+letter	dlog_dw	dlog_dP0	evenResidueNNZ	oddResidueNNZ
+Sqrt[w]	1/(2*w)	0	6	6
+P0	0	P0^(-1)	2	0
+Sqrt[w] - P0	1/(2*(-P0 + Sqrt[w])*Sqrt[w])	-(-P0 + Sqrt[w])^(-1)	7	9
+Sqrt[w] + P0	1/(2*(P0 + Sqrt[w])*Sqrt[w])	(P0 + Sqrt[w])^(-1)	7	9
+2 P0	0	P0^(-1)	2	3

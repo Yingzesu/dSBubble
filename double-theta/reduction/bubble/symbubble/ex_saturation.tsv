@@ -1,0 +1,6 @@
+stage	ex	sumBudget	targets	mastersInBox	outBoxCols	reduced	zeros	broken	systemMasters	status
+symt1	3	5	182	14	0	132	36	0	1738	PASS
+symt1	4	6	294	14	0	231	49	0	1738	PASS
+symt1	5	7	450	14	0	372	64	0	1738	PASS
+symt1	6	8	660	14	0	565	81	0	1738	PASS
+symt1	7	9	935	14	0	821	100	0	1738	PASS

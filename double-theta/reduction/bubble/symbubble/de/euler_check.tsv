@@ -1,0 +1,23 @@
+relation	ss11*Om^ss11 + E1*Om^E1 + E2*Om^E2 == diag(degree)
+certificateScope	exactPoint
+variable	ss11	17/7
+variable	E1	-3/5*I
+variable	E2	-3/5*I
+degreeSource	reduction/bubble/symbubble/scale_degrees.tsv (dSIBP dsLoopTopologyDegree, weights {1,1,1})
+degree	1	-3/13
+degree	2	-16/13
+degree	3	-16/13
+degree	4	-16/13
+degree	5	-29/13
+degree	6	-29/13
+degree	7	-29/13
+degree	8	-29/13
+degree	9	-42/13
+degree	10	-42/13
+degree	11	-42/13
+degree	12	-55/13
+degree	13	-68/13
+degree	14	-68/13
+matrixResidualMaxAbsRe	0
+matrixResidualMaxAbsIm	0
+status	pass

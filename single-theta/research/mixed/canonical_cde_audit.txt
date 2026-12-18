@@ -1,0 +1,10 @@
+Current-paper mixed basis audit (2026-10-21)
+Basis: F1,F2,F3,F4,F5,F6,F7 in the latest manuscript order.
+Raw Kira master numbering: unchanged.
+Source-to-paper permutation: {4,5,6,2,3,7,1}.
+Specialization of this independent Kira workspace: delta=1.
+All 7 current short-basis identities against saved Kira rules: True.
+All 8 generic-delta residues at delta=1 match the converted saved CDE: True.
+Generic-delta default: ../../../current_mixed_basis.m (see top-level README).
+No fresh mixed Kira reduction was performed during collection.
+Exact comparison reports: top-level checks/mixed_basis_checks.json.

@@ -1,0 +1,18 @@
+jkey	flat	bname	sector	parity	sumpow	inT3box	stability
+J[{0, 0}, {{0, 0, 0}, {0, 0, 0}}, {}]	2	B[2,1,1]	top	EE	0	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{0, 1, 0}, {0, 0, 0}}, {}]	3	B[3,1,1]	top	OE	0	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 1}, {{0, 0, 0}, {0, 0, 0}}, {}]	5	B[5,1,1]	top	EE	1	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{1, 0}, {{0, 0, 0}, {0, 0, 0}}, {}]	6	B[6,1,1]	top	EE	1	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{0, 0, 0}, {1, 0, 0}}, {}]	10	B[10,1,1]	top	EO	1	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 1}, {{0, 0, 0}, {1, 0, 0}}, {}]	20	B[20,1,1]	top	EO	2	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0}, {{1}, {1}}, {}]	25	B[25,1,1]	subsector	EE	2	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{0, 0, 0}, {2, 0, 0}}, {}]	26	B[26,1,1]	top	EE	2	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{0, 1, 0}, {2, 0, 0}}, {}]	28	B[28,1,1]	top	OE	2	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 1}, {{0, 0, 0}, {2, 0, 0}}, {}]	48	B[48,1,1]	top	EE	3	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0}, {{1}, {2}}, {}]	57	B[57,1,1]	subsector	EO	3	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{0, 0, 0}, {3, 0, 0}}, {}]	58	B[58,1,1]	top	EO	3	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0}, {{2}, {2}}, {}]	108	B[9,2,1]	subsector	OO	4	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{0, 0, 0}, {4, 0, 0}}, {}]	109	B[10,2,1]	top	EE	4	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{2, 0, 0}, {2, 0, 0}}, {}]	111	B[12,2,1]	top	EE	4	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{0, 0, 0}, {5, 0, 0}}, {}]	189	B[90,2,1]	top	EO	5	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
+J[{0, 0}, {{2, 0, 0}, {3, 0, 0}}, {}]	191	B[92,2,1]	top	EO	5	in	in-box（lsym 线交换对称认证 2026-11-01；基准 box_work_lsym；镜像对已折叠）
