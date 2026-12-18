@@ -3,7 +3,7 @@
 Analytic results and calculation files for the one-loop two-site bubble contribution to cosmological correlators in de Sitter space.
 
 **Jiaqi Chen, Bo Feng and Yingze Su**  
-[Canonical Differential Equations of Two-site Bubble Cosmological Correlator Family](https://arxiv.org/abs/2611.39591) · [Paper (PDF)](https://arxiv.org/pdf/2611.39591)
+[Canonical Differential Equations for the Massless Bubble Cosmological Correlator Family](https://arxiv.org/abs/2611.39591) · [Paper (PDF)](https://arxiv.org/pdf/2611.39591)
 
 ## Where to start
 
@@ -117,7 +117,7 @@ If you use these results, please cite the [bubble paper](https://arxiv.org/abs/2
 ```bibtex
 @article{ChenFengSu2026Bubble,
   author = {Chen, Jiaqi and Feng, Bo and Su, Yingze},
-  title = {Canonical Differential Equations of Two-site Bubble Cosmological Correlator Family},
+  title = {Canonical Differential Equations for the Massless Bubble Cosmological Correlator Family},
   year = {2026},
   eprint = {2611.39591},
   archivePrefix = {arXiv},
